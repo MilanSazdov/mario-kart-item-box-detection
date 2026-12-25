@@ -18,7 +18,7 @@ The boxes change color all the time and are seen from many angles, but every box
 4. **Watch the area above the kart.** In every frame the window slides over it. A window with a score of 0.5 or more means that a "?" has popped up, so the kart has just picked up a box.
 5. **Look back.** The 4 frames before the sign still show the boxes. In each of them the window slides over the lane ahead of the kart.
 6. **Group the hits.** Neighboring windows fire on the same sign, so every connected group of hits is one box.
-7. **Count.** The frame with the most boxes gives the size of the pickup. The next pickup can start 10 frames later.
+7. **Count.** The frame with the most boxes gives the size of the pickup. The trigger is then switched off for 10 frames.
 8. **Sum** of the pickups is the prediction for the video.
 
 ![All steps for one pickup](examples/video14/pickup_3/0_overview.jpg)
